@@ -1,0 +1,1 @@
+#logo-container { display: flex; align-items: center; justify-content: center; width: 100%; } .logo-image { display: block; object-fit: contain; transition: opacity 0.2s ease; } .logo-image:not(.logo-loaded) { opacity: 0; } .logo-image.logo-loaded { opacity: 1; } .logo-image.logo-error { display: none; } 
